@@ -1,0 +1,21 @@
+# Beispiel: eigene Entity-IDs zuordnen. Nicht genannte Schlüssel behalten den Standard (siehe README.md).
+type: custom:malibu-plan-card
+flow_color: blau
+theme: dunkel
+breakpoint: 600
+starlink_ssid: MeinStarlink
+mode_options:
+  urlaub: Urlaub
+  standby: Standby
+entities:
+  soc: sensor.smartshunt_state_of_charge
+  volt: sensor.smartshunt_voltage
+  batW: sensor.smartshunt_power
+  pv: sensor.mppt_pv_power
+  pvTag: sensor.mppt_yield_today
+  wetter: weather.forecast_home
+truma_entities:
+  klima: climate.truma_combi
+alarm_entities:
+  - sensor.multiplus_overload_alarm
+  - sensor.multiplus_temperature_alarm
